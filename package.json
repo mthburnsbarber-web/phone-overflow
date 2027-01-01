@@ -1,0 +1,16 @@
+{
+  "name": "phone-overflow",
+  "version": "0.1.0",
+  "description": "Opens every page of a sitemap in a headless phone-size browser and reports sideways scrolling, the element that causes it, and tap targets that are too small.",
+  "license": "MIT",
+  "author": "Michael Barber",
+  "type": "module",
+  "bin": { "phone-overflow": "phone-overflow.mjs" },
+  "files": ["phone-overflow.mjs", "lib/"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "playwright": "^1.62.0" },
+  "homepage": "https://github.com/mthburnsbarber-web/phone-overflow",
+  "repository": { "type": "git", "url": "git+https://github.com/mthburnsbarber-web/phone-overflow.git" },
+  "keywords": ["mobile", "overflow", "horizontal-scroll", "tap-targets", "responsive", "playwright", "webkit", "sitemap", "cli", "ci"]
+}
