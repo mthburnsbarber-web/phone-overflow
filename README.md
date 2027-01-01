@@ -3,7 +3,26 @@
 Opens every page of a sitemap in a phone-size browser, without a window, and reports three things: pages that scroll sideways, the element that causes it, and buttons and links that are too small for a finger.
 
 ```text
-@@OUTPUT@@
+$ node phone-overflow.mjs http://127.0.0.1:8419/
+http://127.0.0.1:8419/table
+  scrolls 341 px sideways
+    body > main > div.box > table  700 px wide, from 16 to 716  "Monday Tuesday"
+
+http://127.0.0.1:8419/two
+  scrolls 241 px sideways
+    body > main > img  600 px wide, from 16 to 616  "Wide picture"
+    body > main > input.field  450 px wide, from 16 to 466  "Name"
+
+http://127.0.0.1:8419/small
+  4 tap targets under 44 px
+    main > ul > li > a  43 x 18  "Home"
+    main > ul > li > a  29 x 18  "Two"
+    body > main > button.x  24 x 24  "Close"
+    body > main > input  12 x 12  "Alone"
+
+...
+
+13 pages checked in webkit at 375 px, 5 fine, 8 with problems
 ```
 
 That is part of the output for the demo site in this repository.

@@ -21,7 +21,3 @@ jobs:
       - run: npm test
         env:
           TEST_BROWSERS: webkit,chromium
-      - run: |
-          node demo/site.mjs &
-          sleep 2
-          node phone-overflow.mjs http://127.0.0.1:8419/ || echo "exit $?"

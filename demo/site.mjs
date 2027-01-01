@@ -20,7 +20,7 @@ export const broken = {
   '/table': page('<div class="box"><table><tr><td>Monday</td><td>Tuesday</td></tr></table></div>', 'table{width:700px}'),
   '/long-word': page(`<p class="key">${'0123456789abcdef'.repeat(5)}</p>`),
   '/code': page('<div class="grid"><section><h2>Install</h2><pre>npm install something-with-a-very-long-name --and-a-long-option</pre></section></div>', '.grid{display:grid}'),
-  '/two': page('<img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="600" height="40" alt="Wide picture"><p>Text</p><input class="field" aria-label="Name">', '.field{width:450px;height:48px}'),
+  '/two': page('<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="600" height="40" alt="Wide picture"><p>Text</p><input class="field" aria-label="Name">', '.field{width:450px;height:48px}'),
   '/escaped': page('<div class="cut"><div class="badge">New</div></div>', '.cut{overflow:hidden;height:60px}.badge{position:absolute;left:300px;width:200px;height:40px}'),
   '/late': page('<div style="height:2000px"></div><div id="end"></div><script>new IntersectionObserver((seen,o)=>{if(seen[0].isIntersecting){o.disconnect();document.querySelector("#end").innerHTML=\'<div class="late" style="width:500px;height:20px"></div>\'}}).observe(document.querySelector("#end"))</script>', '#end{height:20px}'),
   '/old': page('<h1>Made for a desk</h1>', '', ''),
